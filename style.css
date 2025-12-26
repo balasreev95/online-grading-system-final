@@ -1,0 +1,149 @@
+:root {
+    --primary: #6366f1;
+    --secondary: #ec4899;
+    --accent: #22c55e;
+    --warning: #f97316;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #fadadd;
+    animation: backgroundFade 6s ease-in-out infinite alternate;
+    transition: background-color 0.6s ease;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    border: 1px solid rgba(148, 163, 184, 0.3);
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
+    transition: 
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        background-color 0.4s ease;
+}
+
+.glass-card:hover {
+    background-color: rgba(255, 255, 255, 1);
+    transform: scale(1.03);
+    box-shadow: 0 22px 55px rgba(15, 23, 42, 0.25);
+}
+
+.role-gradient-student {
+    background: linear-gradient(135deg, #6366f1, #22c55e);
+    color: #fff;
+    animation: gradientShift 6s ease infinite alternate;
+    transition: filter 0.4s ease;
+}
+
+.role-gradient-teacher {
+    background: linear-gradient(135deg, #ec4899, #f97316);
+    color: #fff;
+    animation: gradientShift 6s ease infinite alternate;
+    transition: filter 0.4s ease;
+}
+
+
+.header-gradient {
+    background: linear-gradient(120deg, #6366f1, #ec4899, #22c55e);
+    color: #fff;
+    animation: slideDown 1s ease;
+}
+
+
+.pill-tag {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 6px 14px;
+    border-radius: 50px;
+    font-size: 14px;
+    display: inline-block;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.pill-tag:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+    color: #fff;
+}
+.card {
+    border-radius: 16px;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.card:hover {
+    background-color: #f8fafc;
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ================= BUTTONS ================= */
+button {
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ================= TABLE ================= */
+.table thead {
+    background: linear-gradient(135deg, #6366f1, #ec4899);
+    color: #fff;
+}
+
+.table tbody tr {
+    transition:
+        background-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(129, 140, 248, 0.08);
+    transform: scale(1.01);
+}
+
+/* ================= SECTION FADE ================= */
+.fade-section {
+    animation: fadeSlide 0.6s ease;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes backgroundFade {
+    from { background-color: #fadadd; }
+    to { background-color: #ffe4e1; }
+}
+
+@keyframes gradientShift {
+    from { filter: hue-rotate(0deg); }
+    to { filter: hue-rotate(30deg); }
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
